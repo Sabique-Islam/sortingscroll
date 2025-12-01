@@ -4,7 +4,7 @@
     {
       "id": "axiom",
       "name": "House Axiom",
-      "badge": "/assests/badges/axiom.png",
+      "badge": "/assets/badges/axiom.png",
       "description": "Builders, engineers, tech-first problem solvers.",
       "tagline": "Build. Solve. Optimize.",
       "gradient": {
@@ -25,7 +25,7 @@
     {
       "id": "vortex",
       "name": "House Vortex",
-      "badge": "/assests/badges/vortex.png",
+      "badge": "/assets/badges/vortex.png",
       "description": "High-energy chaos, nightlife, zero structure.",
       "tagline": "Live fast, sleep never.",
       "gradient": {
@@ -46,7 +46,7 @@
     {
       "id": "crescendo",
       "name": "House Crescendo",
-      "badge": "/assests/badges/crescendo.png",
+      "badge": "/assets/badges/crescendo.png",
       "description": "Music, arts, performance. Lives for expression.",
       "tagline": "Create without limits.",
       "gradient": {
@@ -67,7 +67,7 @@
     {
       "id": "meridian",
       "name": "House Meridian",
-      "badge": "/assests/badges/meridian.png",
+      "badge": "/assets/badges/meridian.png",
       "description": "Academic grinders and GPA maximalists.",
       "tagline": "Excellence through discipline.",
       "gradient": {
@@ -88,7 +88,7 @@
     {
       "id": "solus",
       "name": "House Solus",
-      "badge": "/assests/badges/solus.png",
+      "badge": "/assets/badges/solus.png",
       "description": "Independent, introverted, lone-wolf types.",
       "tagline": "Strength in solitude.",
       "gradient": {
@@ -109,7 +109,7 @@
     {
       "id": "rift",
       "name": "House Rift",
-      "badge": "/assests/badges/rift.png",
+      "badge": "/assets/badges/rift.png",
       "description": "Rebels, contrarians, don't-care-about-rules crowd.",
       "tagline": "Rules are suggestions.",
       "gradient": {
@@ -130,7 +130,7 @@
     {
       "id": "flux",
       "name": "House Flux",
-      "badge": "/assests/badges/flux.png",
+      "badge": "/assets/badges/flux.png",
       "description": "Weirdos, chaotic creatives, unpredictable energy.",
       "tagline": "Embrace the chaos.",
       "gradient": {
