@@ -1,0 +1,15 @@
+# Sorting Scroll Theme for Zola
+# A minimal, monochrome quiz theme with terminal aesthetics
+
+name = "sorting-scroll"
+description = "A personality quiz theme for Sorting Scroll - discover your house"
+license = "MIT"
+homepage = "https://sortingscroll.netlify.app"
+min_version = "0.14.0"
+
+[author]
+name = "Sorting Scroll"
+
+[extra]
+site_title = "Sorting Scroll"
+site_description = "Discover which house you belong to"
