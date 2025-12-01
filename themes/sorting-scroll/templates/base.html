@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{% block description %}{{ config.description | default(value='Discover which house you belong to') }}{% endblock %}">
+    
+    <title>{% block title %}{{ config.title | default(value='Sorting Scroll') }}{% endblock %}</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/assests/images/hat.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ get_url(path='sorting-scroll.css') }}">
+    
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <div class="site-wrapper">
+        {% include "partials/header.html" %}
+        
+        <main>
+            {% block content %}{% endblock %}
+        </main>
+        
+        {% include "partials/footer.html" %}
+    </div>
+    
+    {% block scripts %}{% endblock %}
+</body>
+</html>
