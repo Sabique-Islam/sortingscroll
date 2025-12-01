@@ -1,0 +1,131 @@
+[
+  {
+    "id": "q001",
+    "primary_trait": "creativity",
+    "question": "What do you usually do when you're bored?",
+    "options": [
+      { "id": "a", "label": "Mess around with some art/music", "effects": { "creativity": 2, "eccentricity": 1 } },
+      { "id": "b", "label": "Start building or coding something", "effects": { "ambition": 2, "discipline": 1 } },
+      { "id": "c", "label": "Scroll aimlessly or sleep", "effects": { "chaos": 1 } },
+      { "id": "d", "label": "Hang out with someone", "effects": { "social": 1 } },
+      { "id": "e", "label": "Be alone and zone out", "effects": { "individualism": 2 } }
+    ]
+  },
+
+  {
+    "id": "q002",
+    "primary_trait": "ambition",
+    "question": "How do you handle long-term goals?",
+    "options": [
+      { "id": "a", "label": "Locked in, structured, planned", "effects": { "discipline": 2, "ambition": 2 } },
+      { "id": "b", "label": "I focus only when I care enough", "effects": { "ambition": 1 } },
+      { "id": "c", "label": "Random bursts of motivation", "effects": { "chaos": 1, "ambition": 1 } },
+      { "id": "d", "label": "I don't care much about long-term planning", "effects": { "chaos": 2 } },
+      { "id": "e", "label": "I prefer independent personal goals, not society-approved ones", "effects": { "individualism": 2 } }
+    ]
+  },
+
+  {
+    "id": "q003",
+    "primary_trait": "social",
+    "question": "Your ideal Friday night?",
+    "options": [
+      { "id": "a", "label": "Party or some group scene", "effects": { "social": 2, "chaos": 2 } },
+      { "id": "b", "label": "Movie night with 2–3 close people", "effects": { "social": 1 } },
+      { "id": "c", "label": "Working on my own thing", "effects": { "discipline": 1, "individualism": 1 } },
+      { "id": "d", "label": "Practicing art/music", "effects": { "creativity": 2 } },
+      { "id": "e", "label": "I need peace and isolation", "effects": { "individualism": 2, "social": -1 } }
+    ]
+  },
+
+  {
+    "id": "q004",
+    "primary_trait": "discipline",
+    "question": "How do you act when a deadline is close?",
+    "options": [
+      { "id": "a", "label": "Already finished earlier", "effects": { "discipline": 3 } },
+      { "id": "b", "label": "I pace myself and finish properly", "effects": { "discipline": 2 } },
+      { "id": "c", "label": "Night-before grind session", "effects": { "chaos": 1, "ambition": 1 } },
+      { "id": "d", "label": "Let’s see how badly I can push it", "effects": { "chaos": 2 } },
+      { "id": "e", "label": "I don’t even pretend to care", "effects": { "individualism": 1, "chaos": 1 } }
+    ]
+  },
+
+  {
+    "id": "q005",
+    "primary_trait": "eccentricity",
+    "question": "How comfortable are you being ‘different’?",
+    "options": [
+      { "id": "a", "label": "I don't try, I just am", "effects": { "eccentricity": 3 } },
+      { "id": "b", "label": "Open to weirdness when needed", "effects": { "eccentricity": 2 } },
+      { "id": "c", "label": "Neutral, don’t think about it", "effects": { } },
+      { "id": "d", "label": "Prefer blending in", "effects": { "social": 1 } },
+      { "id": "e", "label": "I hide parts of myself intentionally", "effects": { "individualism": 2 } }
+    ]
+  },
+
+  {
+    "id": "q006",
+    "primary_trait": "individualism",
+    "question": "Group project preference?",
+    "options": [
+      { "id": "a", "label": "I’d rather do the whole thing myself", "effects": { "individualism": 3, "discipline": 1 } },
+      { "id": "b", "label": "Divide and conquer properly", "effects": { "discipline": 2 } },
+      { "id": "c", "label": "I'll do my part, don't expect more", "effects": { "ambition": 1 } },
+      { "id": "d", "label": "I end up socializing more than working", "effects": { "social": 2 } },
+      { "id": "e", "label": "I vanish halfway through", "effects": { "chaos": 2 } }
+    ]
+  },
+
+  {
+    "id": "q007",
+    "primary_trait": "chaos",
+    "question": "How predictable is your daily routine?",
+    "options": [
+      { "id": "a", "label": "Very structured, almost the same daily", "effects": { "discipline": 3 } },
+      { "id": "b", "label": "Mostly stable with minor variance", "effects": { "discipline": 1 } },
+      { "id": "c", "label": "Flows depending on mood", "effects": { "chaos": 2 } },
+      { "id": "d", "label": "Pure randomness, no pattern", "effects": { "chaos": 3, "eccentricity": 1 } },
+      { "id": "e", "label": "I adapt only to what matters to me", "effects": { "individualism": 2 } }
+    ]
+  },
+
+  {
+    "id": "q008",
+    "primary_trait": "creativity",
+    "question": "How do you like solving problems?",
+    "options": [
+      { "id": "a", "label": "Logical, step-by-step", "effects": { "discipline": 2 } },
+      { "id": "b", "label": "Break it and rebuild it differently", "effects": { "creativity": 2 } },
+      { "id": "c", "label": "Try random stuff and see what sticks", "effects": { "chaos": 2 } },
+      { "id": "d", "label": "Ask people and compare ideas", "effects": { "social": 2 } },
+      { "id": "e", "label": "Sit quietly and think alone", "effects": { "individualism": 2 } }
+    ]
+  },
+
+  {
+    "id": "q009",
+    "primary_trait": "ambition",
+    "question": "Your reaction to someone outperforming you?",
+    "options": [
+      { "id": "a", "label": "Fuel — I step up harder", "effects": { "ambition": 3 } },
+      { "id": "b", "label": "I improve gradually, no drama", "effects": { "ambition": 1, "discipline": 1 } },
+      { "id": "c", "label": "I don’t care enough to compare", "effects": { "individualism": 2 } },
+      { "id": "d", "label": "I spiral into chaos mode", "effects": { "chaos": 2 } },
+      { "id": "e", "label": "I switch goals entirely", "effects": { "eccentricity": 1, "chaos": 1 } }
+    ]
+  },
+
+  {
+    "id": "q010",
+    "primary_trait": "social",
+    "question": "You walk into a room full of unfamiliar people. What now?",
+    "options": [
+      { "id": "a", "label": "Straight in, start talking", "effects": { "social": 3 } },
+      { "id": "b", "label": "Observe for a minute then blend", "effects": { "social": 1 } },
+      { "id": "c", "label": "Stick to my known circle", "effects": { "social": 0 } },
+      { "id": "d", "label": "Quiet corner, headphones on", "effects": { "individualism": 2 } },
+      { "id": "e", "label": "Leave the room if possible", "effects": { "individualism": 3, "social": -1 } }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "version": "0.1",
+  "traits": [
+    { "id": "ambition", "label": "Ambition" },
+    { "id": "creativity", "label": "Creativity" },
+    { "id": "chaos", "label": "Chaos" },
+    { "id": "discipline", "label": "Discipline" },
+    { "id": "social", "label": "Sociability" },
+    { "id": "individualism", "label": "Individualism" },
+    { "id": "eccentricity", "label": "Eccentricity" }
+  ]
+}

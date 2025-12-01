@@ -1,0 +1,110 @@
+{
+  "version": "0.1",
+  "houses": [
+    {
+      "id": "axiom",
+      "name": "House Axiom",
+      "badge": "/assets/badges/axiom.svg",
+      "description": "Builders, engineers, tech-first problem solvers.",
+      "weights": {
+        "ambition": 4,
+        "creativity": 1,
+        "chaos": 0,
+        "discipline": 4,
+        "social": 1,
+        "individualism": 2,
+        "eccentricity": 1
+      }
+    },
+    {
+      "id": "vortex",
+      "name": "House Vortex",
+      "badge": "/assets/badges/vortex.svg",
+      "description": "High-energy chaos, nightlife, zero structure.",
+      "weights": {
+        "ambition": 1,
+        "creativity": 2,
+        "chaos": 5,
+        "discipline": 0,
+        "social": 5,
+        "individualism": 1,
+        "eccentricity": 2
+      }
+    },
+    {
+      "id": "crescendo",
+      "name": "House Crescendo",
+      "badge": "/assets/badges/crescendo.svg",
+      "description": "Music, arts, performance. Lives for expression.",
+      "weights": {
+        "ambition": 2,
+        "creativity": 5,
+        "chaos": 2,
+        "discipline": 1,
+        "social": 3,
+        "individualism": 2,
+        "eccentricity": 3
+      }
+    },
+    {
+      "id": "meridian",
+      "name": "House Meridian",
+      "badge": "/assets/badges/meridian.svg",
+      "description": "Academic grinders and GPA maximalists.",
+      "weights": {
+        "ambition": 4,
+        "creativity": 1,
+        "chaos": 0,
+        "discipline": 5,
+        "social": 1,
+        "individualism": 2,
+        "eccentricity": 0
+      }
+    },
+    {
+      "id": "solus",
+      "name": "House Solus",
+      "badge": "/assets/badges/solus.svg",
+      "description": "Independent, introverted, lone-wolf types.",
+      "weights": {
+        "ambition": 2,
+        "creativity": 2,
+        "chaos": 1,
+        "discipline": 2,
+        "social": 0,
+        "individualism": 5,
+        "eccentricity": 2
+      }
+    },
+    {
+      "id": "rift",
+      "name": "House Rift",
+      "badge": "/assets/badges/rift.svg",
+      "description": "Rebels, contrarians, don’t-care-about-rules crowd.",
+      "weights": {
+        "ambition": 2,
+        "creativity": 3,
+        "chaos": 3,
+        "discipline": 0,
+        "social": 2,
+        "individualism": 4,
+        "eccentricity": 3
+      }
+    },
+    {
+      "id": "flux",
+      "name": "House Flux",
+      "badge": "/assets/badges/flux.svg",
+      "description": "Weirdos, chaotic creatives, unpredictable energy.",
+      "weights": {
+        "ambition": 1,
+        "creativity": 4,
+        "chaos": 4,
+        "discipline": 0,
+        "social": 2,
+        "individualism": 3,
+        "eccentricity": 5
+      }
+    }
+  ]
+}
