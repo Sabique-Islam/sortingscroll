@@ -8,16 +8,18 @@
             const houses = data.houses.slice(0, 4);
             
             grid.innerHTML = houses.map(house => `
-                <div class="house-preview">
-                    <div class="preview-header">
-                        <div class="preview-badge">
-                            <span class="badge-icon">⬡</span>
+                <div class="house-card-gradient" style="--gradient-from: ${house.gradient.from}; --gradient-to: ${house.gradient.to}; --accent: ${house.gradient.accent};">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="card-badge">
+                            <img src="${house.badge}" alt="${house.name}" onerror="this.parentElement.innerHTML='<span class=\\'badge-icon\\'>⬡</span>'">
                         </div>
-                        <h3 class="preview-name">${house.name}</h3>
-                    </div>
-                    <p class="preview-desc">${house.description}</p>
-                    <div class="preview-traits">
-                        ${getTopTraits(house.weights).map(t => `<span class="trait-tag">${t}</span>`).join('')}
+                        <h3 class="card-name">${house.name}</h3>
+                        <p class="card-tagline">"${house.tagline}"</p>
+                        <p class="card-desc">${house.description}</p>
+                        <div class="card-traits">
+                            ${getTopTraits(house.weights).map(t => `<span class="trait-tag">${t}</span>`).join('')}
+                        </div>
                     </div>
                 </div>
             `).join('');
