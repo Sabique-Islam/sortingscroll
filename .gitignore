@@ -1,0 +1,17 @@
+# Zola build output
+/public/
+
+# Zola cache
+/.zola/
+
+# Node dependencies if you use npm for assets
+/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
