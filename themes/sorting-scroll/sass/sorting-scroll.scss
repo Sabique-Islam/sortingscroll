@@ -668,8 +668,8 @@ main {
   }
   
   .card-badge {
-    width: 56px;
-    height: 56px;
+    width: 80px;
+    height: 80px;
     margin-bottom: 1.25rem;
     border: 2px solid var(--accent);
     border-radius: 50%;
@@ -680,8 +680,8 @@ main {
     box-shadow: 0 0 20px rgba(var(--accent), 0.2);
     
     img {
-      max-width: 60%;
-      max-height: 60%;
+      max-width: 70%;
+      max-height: 70%;
       filter: brightness(1.1);
     }
     
@@ -766,8 +766,8 @@ main {
   }
   
   .result-badge {
-    width: 120px;
-    height: 120px;
+    width: 140px;
+    height: 140px;
     margin: 0 auto 1.5rem;
     border: 3px solid var(--accent);
     border-radius: 50%;
@@ -780,8 +780,8 @@ main {
       0 0 60px color-mix(in srgb, var(--accent) 20%, transparent);
     
     img {
-      max-width: 65%;
-      max-height: 65%;
+      max-width: 70%;
+      max-height: 70%;
       filter: brightness(1.2);
     }
     
@@ -1223,8 +1223,8 @@ textarea {
   }
   
   .card-badge-wrap {
-    width: 56px;
-    height: 56px;
+    width: 72px;
+    height: 72px;
     border: 2px solid;
     border-radius: 50%;
     display: flex;
@@ -1234,8 +1234,8 @@ textarea {
     flex-shrink: 0;
     
     img {
-      max-width: 60%;
-      max-height: 60%;
+      max-width: 70%;
+      max-height: 70%;
     }
     
     span {
