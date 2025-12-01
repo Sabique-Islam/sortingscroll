@@ -1,0 +1,989 @@
+// ============================================
+// Variables
+// ============================================
+$bg-primary: #0a0a0a;
+$bg-secondary: #0f0f0f;
+$bg-tertiary: #151515;
+$bg-card: #111111;
+
+$text-primary: #e8e8e8;
+$text-secondary: #a8a8a8;
+$text-muted: #606060;
+$text-dim: #454545;
+
+$border-color: #2a2a2a;
+$border-light: #3a3a3a;
+$border-hover: #4a4a4a;
+
+$accent: #888888;
+$accent-hover: #d0d0d0;
+
+// House colors (subtle, monochrome-friendly)
+$house-axiom: #7a8a9a;
+$house-vortex: #9a7a8a;
+$house-crescendo: #8a9a7a;
+$house-meridian: #8a8a9a;
+$house-solus: #7a9a8a;
+$house-rift: #9a8a7a;
+$house-flux: #8a7a9a;
+
+$font-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', 'Monaco', 'Consolas', monospace;
+$font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+$transition-fast: 0.12s ease;
+$transition-normal: 0.2s ease;
+
+$radius-sm: 2px;
+$radius-md: 4px;
+
+// ============================================
+// Reset & Base
+// ============================================
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-mono;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: $text-primary;
+  background-color: $bg-primary;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: $text-muted;
+  color: $bg-primary;
+}
+
+// ============================================
+// Typography
+// ============================================
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-mono;
+  font-weight: 500;
+  color: $text-primary;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+h1 {
+  font-size: 1.6rem;
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  font-size: 1.3rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: $text-secondary;
+}
+
+a {
+  color: $text-primary;
+  text-decoration: none;
+  transition: color $transition-fast;
+  
+  &:hover {
+    color: $accent-hover;
+  }
+}
+
+strong {
+  font-weight: 600;
+  color: $text-primary;
+}
+
+small {
+  font-size: 0.8rem;
+  color: $text-muted;
+}
+
+// ============================================
+// Layout
+// ============================================
+.site-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.container-narrow {
+  max-width: 600px;
+}
+
+main {
+  flex: 1;
+  padding: 2rem 0 4rem;
+}
+
+// ============================================
+// Header
+// ============================================
+.site-header {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid $border-color;
+  background: $bg-primary;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  
+  .header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.site-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: $text-primary;
+  text-decoration: none;
+  
+  .logo-icon {
+    font-size: 1.2rem;
+    opacity: 0.7;
+  }
+  
+  &:hover {
+    color: $accent-hover;
+    
+    .logo-icon {
+      opacity: 1;
+    }
+  }
+}
+
+// ============================================
+// Navigation
+// ============================================
+.site-nav {
+  ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+  }
+  
+  a {
+    font-size: 0.85rem;
+    color: $text-muted;
+    padding: 0.25rem 0;
+    border-bottom: 1px solid transparent;
+    transition: all $transition-fast;
+    
+    &:hover {
+      color: $text-primary;
+      border-color: $border-light;
+    }
+    
+    &.active {
+      color: $text-primary;
+      border-color: $text-muted;
+    }
+  }
+}
+
+// ============================================
+// Footer
+// ============================================
+.site-footer {
+  padding: 1.5rem 0;
+  border-top: 1px solid $border-color;
+  
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    color: $text-dim;
+  }
+  
+  a {
+    color: $text-muted;
+    
+    &:hover {
+      color: $text-secondary;
+    }
+  }
+}
+
+// ============================================
+// Hero Section
+// ============================================
+.hero {
+  text-align: center;
+  padding: 4rem 0;
+  border-bottom: 1px solid $border-color;
+  
+  .hero-icon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.6;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.02em;
+  }
+  
+  .hero-subtitle {
+    font-size: 1rem;
+    color: $text-muted;
+    max-width: 500px;
+    margin: 0 auto 2rem;
+  }
+  
+  .hero-prompt {
+    font-size: 0.85rem;
+    color: $text-dim;
+    
+    &::before {
+      content: '> ';
+      color: $text-muted;
+    }
+  }
+}
+
+// ============================================
+// Buttons
+// ============================================
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: $font-mono;
+  font-size: 0.85rem;
+  color: $text-secondary;
+  background: transparent;
+  border: 1px solid $border-color;
+  padding: 0.6rem 1.25rem;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  transition: all $transition-fast;
+  text-decoration: none;
+  
+  &:hover {
+    color: $text-primary;
+    border-color: $border-hover;
+    background: $bg-secondary;
+  }
+  
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+.btn-primary {
+  background: $text-primary;
+  color: $bg-primary;
+  border-color: $text-primary;
+  
+  &:hover {
+    background: $accent-hover;
+    border-color: $accent-hover;
+    color: $bg-primary;
+  }
+}
+
+.btn-lg {
+  padding: 0.75rem 2rem;
+  font-size: 0.9rem;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  
+  &:hover {
+    border-color: $border-color;
+  }
+}
+
+// ============================================
+// Cards
+// ============================================
+.card {
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: $radius-md;
+  padding: 1.5rem;
+  transition: border-color $transition-fast;
+  
+  &:hover {
+    border-color: $border-light;
+  }
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid $border-color;
+}
+
+.card-title {
+  font-size: 1rem;
+  margin-bottom: 0;
+}
+
+.card-meta {
+  font-size: 0.75rem;
+  color: $text-dim;
+}
+
+// ============================================
+// Terminal Window
+// ============================================
+.terminal-window {
+  background: $bg-secondary;
+  border: 1px solid $border-color;
+  border-radius: $radius-md;
+  overflow: hidden;
+  
+  .terminal-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1rem;
+    background: $bg-tertiary;
+    border-bottom: 1px solid $border-color;
+    
+    .terminal-dots {
+      display: flex;
+      gap: 0.4rem;
+      
+      span {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: $border-light;
+      }
+    }
+    
+    .terminal-title {
+      flex: 1;
+      text-align: center;
+      font-size: 0.75rem;
+      color: $text-dim;
+    }
+  }
+  
+  .terminal-body {
+    padding: 1.25rem;
+  }
+}
+
+// ============================================
+// Quiz Styles
+// ============================================
+.quiz-container {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.quiz-progress {
+  margin-bottom: 2rem;
+  
+  .progress-bar {
+    height: 2px;
+    background: $border-color;
+    border-radius: 1px;
+    overflow: hidden;
+    
+    .progress-fill {
+      height: 100%;
+      background: $text-muted;
+      transition: width 0.3s ease;
+    }
+  }
+  
+  .progress-text {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+    font-size: 0.75rem;
+    color: $text-dim;
+  }
+}
+
+.quiz-question {
+  margin-bottom: 2rem;
+  
+  .question-number {
+    font-size: 0.75rem;
+    color: $text-dim;
+    margin-bottom: 0.5rem;
+    
+    &::before {
+      content: '// ';
+    }
+  }
+  
+  .question-text {
+    font-size: 1.15rem;
+    color: $text-primary;
+    line-height: 1.5;
+  }
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.quiz-option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-family: $font-mono;
+  font-size: 0.9rem;
+  color: $text-secondary;
+  background: $bg-secondary;
+  border: 1px solid $border-color;
+  padding: 1rem 1.25rem;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  transition: all $transition-fast;
+  
+  &::before {
+    content: attr(data-key) '. ';
+    color: $text-dim;
+    margin-right: 0.5rem;
+  }
+  
+  &:hover {
+    color: $text-primary;
+    border-color: $border-hover;
+    background: $bg-tertiary;
+  }
+  
+  &.selected {
+    color: $text-primary;
+    border-color: $text-muted;
+    background: $bg-tertiary;
+    
+    &::before {
+      color: $text-primary;
+    }
+  }
+}
+
+.quiz-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid $border-color;
+}
+
+// ============================================
+// Results Page
+// ============================================
+.results-container {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.result-reveal {
+  text-align: center;
+  padding: 3rem 0;
+  
+  .result-label {
+    font-size: 0.8rem;
+    color: $text-dim;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+  }
+}
+
+.house-card {
+  text-align: center;
+  padding: 2.5rem;
+  border: 1px solid $border-color;
+  background: $bg-secondary;
+  border-radius: $radius-md;
+  
+  .house-badge {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1.5rem;
+    padding: 1rem;
+    border: 2px solid $border-color;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    img {
+      max-width: 100%;
+      max-height: 100%;
+      filter: grayscale(30%);
+    }
+    
+    .badge-placeholder {
+      font-size: 3rem;
+      color: $text-muted;
+    }
+  }
+  
+  .house-name {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .house-tagline {
+    font-size: 0.9rem;
+    color: $text-muted;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+  }
+  
+  .house-description {
+    font-size: 0.9rem;
+    color: $text-secondary;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+// House accent borders
+.house-axiom .house-badge { border-color: $house-axiom; }
+.house-vortex .house-badge { border-color: $house-vortex; }
+.house-crescendo .house-badge { border-color: $house-crescendo; }
+.house-meridian .house-badge { border-color: $house-meridian; }
+.house-solus .house-badge { border-color: $house-solus; }
+.house-rift .house-badge { border-color: $house-rift; }
+.house-flux .house-badge { border-color: $house-flux; }
+
+// ============================================
+// Traits Breakdown
+// ============================================
+.traits-section {
+  margin-top: 3rem;
+  
+  .section-title {
+    font-size: 0.85rem;
+    color: $text-dim;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+    
+    &::before {
+      content: '## ';
+      color: $text-dim;
+    }
+  }
+}
+
+.traits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.trait-item {
+  background: $bg-secondary;
+  border: 1px solid $border-color;
+  padding: 1rem;
+  border-radius: $radius-sm;
+  
+  .trait-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+  }
+  
+  .trait-name {
+    font-size: 0.85rem;
+    color: $text-secondary;
+  }
+  
+  .trait-value {
+    font-size: 0.8rem;
+    color: $text-muted;
+  }
+  
+  .trait-bar {
+    height: 3px;
+    background: $border-color;
+    border-radius: 1px;
+    overflow: hidden;
+    
+    .trait-fill {
+      height: 100%;
+      background: $text-muted;
+      transition: width 0.5s ease;
+    }
+  }
+}
+
+// ============================================
+// Houses Grid
+// ============================================
+.houses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.house-preview {
+  background: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: $radius-md;
+  padding: 1.5rem;
+  transition: all $transition-fast;
+  
+  &:hover {
+    border-color: $border-light;
+  }
+  
+  .preview-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .preview-badge {
+    width: 48px;
+    height: 48px;
+    border: 1px solid $border-color;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    
+    img {
+      max-width: 70%;
+      max-height: 70%;
+      filter: grayscale(40%);
+    }
+    
+    .badge-icon {
+      font-size: 1.5rem;
+      color: $text-muted;
+    }
+  }
+  
+  .preview-name {
+    font-size: 1rem;
+    margin-bottom: 0;
+  }
+  
+  .preview-desc {
+    font-size: 0.85rem;
+    color: $text-muted;
+    margin-bottom: 1rem;
+  }
+  
+  .preview-traits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .trait-tag {
+    font-size: 0.7rem;
+    color: $text-dim;
+    background: $bg-tertiary;
+    padding: 0.2rem 0.5rem;
+    border-radius: $radius-sm;
+    
+    &::before {
+      content: '#';
+    }
+  }
+}
+
+// ============================================
+// Data Display
+// ============================================
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  
+  th, td {
+    text-align: left;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid $border-color;
+  }
+  
+  th {
+    color: $text-muted;
+    font-weight: 500;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  td {
+    color: $text-secondary;
+  }
+  
+  tr:hover td {
+    background: $bg-secondary;
+  }
+}
+
+.json-block {
+  background: $bg-secondary;
+  border: 1px solid $border-color;
+  border-radius: $radius-md;
+  overflow: hidden;
+  
+  .json-header {
+    padding: 0.5rem 1rem;
+    background: $bg-tertiary;
+    border-bottom: 1px solid $border-color;
+    font-size: 0.75rem;
+    color: $text-dim;
+  }
+  
+  pre {
+    margin: 0;
+    padding: 1rem;
+    overflow-x: auto;
+    
+    code {
+      font-size: 0.8rem;
+      color: $text-secondary;
+    }
+  }
+}
+
+// ============================================
+// Form Elements
+// ============================================
+input[type="text"],
+input[type="email"],
+textarea {
+  font-family: $font-mono;
+  font-size: 0.9rem;
+  color: $text-primary;
+  background: $bg-secondary;
+  border: 1px solid $border-color;
+  padding: 0.75rem 1rem;
+  border-radius: $radius-sm;
+  width: 100%;
+  transition: border-color $transition-fast;
+  
+  &:focus {
+    outline: none;
+    border-color: $border-hover;
+  }
+  
+  &::placeholder {
+    color: $text-dim;
+  }
+}
+
+// ============================================
+// Utilities
+// ============================================
+.text-center { text-align: center; }
+.text-muted { color: $text-muted; }
+.text-dim { color: $text-dim; }
+
+.mt-1 { margin-top: 1rem; }
+.mt-2 { margin-top: 2rem; }
+.mt-3 { margin-top: 3rem; }
+.mb-1 { margin-bottom: 1rem; }
+.mb-2 { margin-bottom: 2rem; }
+.mb-3 { margin-bottom: 3rem; }
+
+.hidden { display: none; }
+.visible { display: block; }
+
+// ============================================
+// Loading States
+// ============================================
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  color: $text-dim;
+  
+  &::after {
+    content: '...';
+    animation: dots 1.5s steps(4, end) infinite;
+  }
+}
+
+@keyframes dots {
+  0%, 20% { content: ''; }
+  40% { content: '.'; }
+  60% { content: '..'; }
+  80%, 100% { content: '...'; }
+}
+
+.cursor-blink {
+  display: inline-block;
+  width: 8px;
+  height: 1em;
+  background: $text-primary;
+  margin-left: 2px;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+// ============================================
+// Page Sections
+// ============================================
+.page-header {
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid $border-color;
+  
+  .page-title {
+    margin-bottom: 0.5rem;
+  }
+  
+  .page-desc {
+    color: $text-muted;
+    margin-bottom: 0;
+  }
+}
+
+.section {
+  padding: 3rem 0;
+  
+  &:not(:last-child) {
+    border-bottom: 1px solid $border-color;
+  }
+}
+
+.section-header {
+  margin-bottom: 2rem;
+  
+  .section-title {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+    
+    &::before {
+      content: '> ';
+      color: $text-dim;
+    }
+  }
+}
+
+// ============================================
+// Share / Actions
+// ============================================
+.result-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+// ============================================
+// Responsive
+// ============================================
+@media (max-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+  
+  .hero {
+    padding: 3rem 0;
+    
+    .hero-title {
+      font-size: 1.6rem;
+    }
+  }
+  
+  .site-header .header-inner {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  
+  .site-nav ul {
+    gap: 1rem;
+  }
+  
+  .quiz-question .question-text {
+    font-size: 1.05rem;
+  }
+  
+  .house-card {
+    padding: 2rem 1.5rem;
+  }
+  
+  .houses-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .traits-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 1rem;
+  }
+  
+  .hero {
+    padding: 2rem 0;
+  }
+  
+  .quiz-nav {
+    flex-direction: column;
+    gap: 0.75rem;
+    
+    .btn {
+      width: 100%;
+    }
+  }
+  
+  .result-actions {
+    flex-direction: column;
+    
+    .btn {
+      width: 100%;
+    }
+  }
+}
