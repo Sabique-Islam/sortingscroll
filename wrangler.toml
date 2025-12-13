@@ -4,8 +4,5 @@
 name = "sortingscroll"
 compatibility_date = "2024-12-13"
 
-# Pages-specific settings
+# Pages output directory
 pages_build_output_dir = "public"
-
-[build]
-command = "zola build"
