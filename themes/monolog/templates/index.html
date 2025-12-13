@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block title %}{{ config.extra.site_title | default(value='monolog') }}{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <div class="terminal-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span class="terminal-title">{{ config.extra.site_title | default(value='monolog') }}.sh</span>
+            </div>
+            <div class="terminal-body">
+                {% if config.extra.site_logo %}
+                <img src="{{ config.extra.site_logo }}" alt="{{ config.extra.site_title | default(value='monolog') }}" class="hero-icon">
+                {% endif %}
+                <a href="https://www.netlify.com">
+                    <img src="https://www.netlify.com/v3/img/components/netlify-light.svg" alt="Deploys by Netlify" />
+                </a>
+                <h1 class="hero-title">{{ config.extra.site_title | default(value='monolog') }}</h1>
+                <p class="hero-subtitle">
+                    {{ config.extra.site_description | default(value='A terminal-aesthetic blog') }}
+                </p>
+                <p class="hero-prompt">> {{ config.extra.site_tagline | default(value='thoughts in monospace') }}<span class="cursor-blink"></span></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% if section.pages %}
+<section class="posts-section">
+    <div class="container">
+        <h2 class="section-title">// recent posts</h2>
+        <ul class="post-list">
+            {% for post in section.pages %}
+            <li class="post-item">
+                <a href="{{ post.permalink }}" class="post-link">
+                    <span class="post-title">{{ post.title }}</span>
+                    {% if post.date %}
+                    <span class="post-date">{{ post.date | date(format="%Y-%m-%d") }}</span>
+                    {% endif %}
+                </a>
+                {% if post.description %}
+                <p class="post-excerpt">{{ post.description }}</p>
+                {% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+</section>
+{% endif %}
+{% endblock %}

@@ -2,7 +2,7 @@
 base_url = "https://sortingscroll.nopejs.me"
 
 # Theme configuration
-theme = "sorting-scroll"
+theme = "monolog"
 
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true
@@ -19,6 +19,22 @@ highlight_code = true
 highlight_theme = "base16-ocean-dark"
 
 [extra]
-# Site configuration
+# Branding
 site_title = "Sorting Scroll"
 site_description = "Discover which house you belong to"
+site_tagline = "discover your house"
+site_logo = "/assets/images/hat.png"
+
+# Hero Section
+hero_title = "Sorting Scroll"
+hero_subtitle = "Answer ten questions. Discover which of the seven houses aligns with your personality."
+hero_cta_text = "Start the Quiz"
+
+# Analytics (Umami)
+analytics_id = "dab6c4af-afc5-470b-b35a-53848cf99295"
+
+# Google Site Verification
+google_site_verification = "lZf1W26FUO3GfIdvhOBdFeK3O8HTd5fkSQ1eBdWc1lA"
+
+# Features
+show_export = true

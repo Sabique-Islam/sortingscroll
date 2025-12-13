@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}{{ term.name }} | {{ config.extra.site_title | default(value="monolog") }}{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="page-title">{{ term.name }}</h1>
+    <ul class="post-list">
+    {% for page in term.pages %}
+        <li>
+            <a href="{{ page.permalink }}">{{ page.title }}</a>
+            {% if page.date %}<span class="date">{{ page.date }}</span>{% endif %}
+        </li>
+    {% endfor %}
+    </ul>
+</div>
+{% endblock %}

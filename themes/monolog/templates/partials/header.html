@@ -1,0 +1,27 @@
+<header class="site-header">
+    <div class="container">
+        <div class="header-inner">
+            <a href="{{ config.base_url }}" class="site-logo">
+                {% if config.extra.site_logo %}
+                <img src="{{ config.extra.site_logo }}" alt="{{ config.extra.site_title | default(value='monolog') }}" class="logo-icon">
+                {% endif %}
+                <span>{{ config.extra.site_title | default(value='monolog') | lower }}</span>
+            </a>
+            
+            <nav class="site-nav">
+                <ul>
+                    <li>
+                        <a href="{{ get_url(path='/') }}" {% if current_path is defined and current_path == "/" %}class="active"{% endif %}>home</a>
+                    </li>
+                    {% if config.extra.nav_links %}
+                    {% for link in config.extra.nav_links %}
+                    <li>
+                        <a href="{{ link.url }}" {% if current_path is defined and current_path is starting_with(link.url) %}class="active"{% endif %}>{{ link.name }}</a>
+                    </li>
+                    {% endfor %}
+                    {% endif %}
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>

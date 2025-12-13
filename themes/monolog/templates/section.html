@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}{{ section.title | default(value='Section') }} | {{ config.extra.site_title | default(value='monolog') }}{% endblock %}
+
+{% block content %}
+<div class="container">
+    <header class="page-header">
+        <h1 class="page-title">{{ section.title }}</h1>
+        {% if section.description %}
+        <p class="page-desc">{{ section.description }}</p>
+        {% endif %}
+    </header>
+    
+    <div class="section-content">
+        {{ section.content | safe }}
+    </div>
+    
+    {% if section.pages %}
+    <div class="mt-3">
+        {% for page in section.pages %}
+        <div class="card mb-1">
+            <h3 class="card-title">
+                <a href="{{ page.permalink }}">{{ page.title }}</a>
+            </h3>
+            {% if page.description %}
+            <p class="text-muted mb-0">{{ page.description }}</p>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

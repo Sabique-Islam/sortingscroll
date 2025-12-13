@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Tags | {{ config.extra.site_title | default(value="monolog") }}{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="page-title">Tags</h1>
+    <ul class="tag-list">
+    {% for term in terms %}
+        <li><a href="{{ term.permalink }}">{{ term.name }}</a> ({{ term.pages | length }})</li>
+    {% endfor %}
+    </ul>
+</div>
+{% endblock %}

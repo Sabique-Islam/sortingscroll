@@ -1,49 +1,51 @@
-# SortingScroll
+# Sorting Scroll
 
 SortingScroll is a fun, web platform that sorts students into different “houses” based on their answers to a set of engaging questions. Inspired by Harry Potter, SortingScroll is built purely for entertainment.
 
+## Install
+
+Requires [Zola](https://www.getzola.org/documentation/getting-started/installation/) 0.19.0 or later.
+
+```bash
+git clone https://gitlab.com/nopejs/sortingscroll.git
+cd sortingscroll
+```
+
+## Run locally
+
+```bash
+zola serve
+```
+
+Open http://127.0.0.1:1111
+
+## Build
+
+```bash
+zola build
+```
+
+Output goes to `public/`.
+
+## Deploy
+
+Works with any static host. Set build command to `zola build` and publish directory to `public`.
+
+
+
+## Theme
+
+Uses the monolog theme. See [themes/monolog/README.md](themes/monolog/README.md)
+
 ---
 
-## How it Works
-
-* Students answer a series of personality-based questions.
-* Responses are tallied using an internal scoring system.
-* The student is assigned to a themed house based on their traits.
-
----
-
-[![Netlify Status](https://www.netlify.com/assets/badges/netlify-badge-dark.svg)](https://www.netlify.com)
+## Code of Conduct
+[CODE OF CONDUCT](./CODE_OF_CONDUCT.md)
 
 ---
 
 ## License
 
-SortingScroll is released under the **MIT License**. See [`LICENSE`](./LICENSE) for details.
-
----
-
-## Code of Conduct
-
-We follow a simple community Code of Conduct. See [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md).
-
----
-
-## Development
-
-```
-git clone https://gitlab.com/nopejs/sortingscroll.git
-cd sortingscroll
-```
-
-Run locally:
-```
-zola serve
-```
-
-Build for production:
-
-```
-zola build
-```
+[MIT](./LICENSE)
 
 ---

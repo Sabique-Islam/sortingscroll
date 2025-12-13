@@ -1,0 +1,28 @@
+# Monolog — A Terminal-Aesthetic Zola Theme
+# Dark, minimal, monospace typography
+
+name = "monolog"
+description = "A dark, terminal-aesthetic theme for Zola. Features monospace typography, minimal design, and a focus on content."
+license = "MIT"
+homepage = "https://github.com/nopejs/monolog"
+demo = "https://monolog.nopejs.me"
+min_version = "0.19.0"
+branch = "main"
+
+[author]
+name = "nopejs"
+homepage = "https://github.com/nopejs"
+
+[original]
+author = "nopejs"
+homepage = "https://github.com/nopejs/monolog"
+repo = "https://github.com/nopejs/monolog"
+
+[extra]
+# Theme configuration keys (users can override in their config.toml)
+# site_title = "monolog"
+# site_description = "A terminal-aesthetic blog"
+# site_tagline = "thoughts in monospace"
+# site_logo = ""
+# analytics_id = ""
+# google_site_verification = ""

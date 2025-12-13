@@ -1,0 +1,40 @@
+# Example Site Configuration for Monolog Theme
+# Run with: cd themes/monolog/exampleSite && zola serve
+
+base_url = "http://127.0.0.1:1111"
+
+# Use the monolog theme (symlinked in themes/)
+theme = "monolog"
+
+# Compile SASS
+compile_sass = true
+
+# Generate sitemap
+generate_sitemap = true
+
+# Taxonomies
+taxonomies = [
+    { name = "tags" }
+]
+
+[markdown]
+highlight_code = true
+highlight_theme = "base16-ocean-dark"
+
+[extra]
+# Site branding
+site_title = "monolog"
+site_description = "A terminal-aesthetic blog"
+site_tagline = "thoughts in monospace"
+
+# Optional: Logo image
+# site_logo = "/images/logo.png"
+
+# Optional: Navigation links
+# nav_links = [
+#     { name = "blog", url = "/blog" },
+#     { name = "about", url = "/about" },
+# ]
+
+# Optional: Analytics (leave empty to disable)
+# analytics_id = ""

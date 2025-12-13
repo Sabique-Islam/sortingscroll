@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} | {{ config.extra.site_title | default(value='monolog') }}{% endblock %}
+
+{% block content %}
+<div class="container">
+    <article class="page">
+        <header class="page-header">
+            <h1 class="page-title">{{ page.title }}</h1>
+            {% if page.date %}
+            <time class="page-date">{{ page.date | date(format="%Y-%m-%d") }}</time>
+            {% endif %}
+            {% if page.description %}
+            <p class="page-desc">{{ page.description }}</p>
+            {% endif %}
+        </header>
+        
+        <div class="page-content">
+            {{ page.content | safe }}
+        </div>
+
+        {% if page.taxonomies.tags %}
+        <footer class="page-footer">
+            <div class="tags">
+                {% for tag in page.taxonomies.tags %}
+                <a href="{{ get_taxonomy_url(kind='tags', name=tag) }}" class="tag">#{{ tag }}</a>
+                {% endfor %}
+            </div>
+        </footer>
+        {% endif %}
+    </article>
+</div>
+{% endblock %}
