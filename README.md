@@ -12,8 +12,6 @@ SortingScroll is a fun, web platform that sorts students into different “house
 
 ---
 
-## Powered by Netlify
-
 [![Netlify Status](https://www.netlify.com/assets/badges/netlify-badge-dark.svg)](https://www.netlify.com)
 
 ---
