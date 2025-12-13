@@ -1,15 +1,29 @@
 # Sorting Scroll Theme for Zola
-# A minimal, monochrome quiz theme with terminal aesthetics
+# A terminal-aesthetic personality quiz theme
 
 name = "sorting-scroll"
-description = "A personality quiz theme for Sorting Scroll - discover your house"
+description = "A dark, terminal-aesthetic personality quiz theme for Zola. Features weighted scoring, gradient house cards, and exportable result cards."
 license = "MIT"
-homepage = "https://sortingscroll.netlify.app"
-min_version = "0.14.0"
+homepage = "https://github.com/nopejs/sorting-scroll"
+demo = "https://sortingscroll.nopejs.me"
+min_version = "0.19.0"
+branch = "main"
 
 [author]
-name = "Sorting Scroll"
+name = "nopejs"
+homepage = "https://github.com/nopejs"
+
+[original]
+author = "nopejs"
+homepage = "https://github.com/nopejs/sorting-scroll"
+repo = "https://github.com/nopejs/sorting-scroll"
 
 [extra]
-site_title = "Sorting Scroll"
-site_description = "Discover which house you belong to"
+# Theme configuration keys (users can override in their config.toml)
+# site_logo = "/assets/images/hat.png"
+# site_tagline = "discover your house"
+# hero_title = "Sorting Scroll"
+# hero_subtitle = "Answer ten questions. Discover which of the seven houses aligns with your personality."
+# hero_cta_text = "Start the Quiz"
+# analytics_id = ""
+# show_export = true

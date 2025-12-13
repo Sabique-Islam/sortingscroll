@@ -1,0 +1,152 @@
+{
+  "version": "0.1",
+  "houses": [
+    {
+      "id": "axiom",
+      "name": "House Axiom",
+      "badge": "/assets/badges/axiom.png",
+      "description": "Builders, engineers, tech-first problem solvers.",
+      "tagline": "Build. Solve. Optimize.",
+      "gradient": {
+        "from": "#1a2a3a",
+        "to": "#0a1520",
+        "accent": "#4a7a9a"
+      },
+      "weights": {
+        "ambition": 4,
+        "creativity": 1,
+        "chaos": 0,
+        "discipline": 4,
+        "social": 1,
+        "individualism": 2,
+        "eccentricity": 1
+      }
+    },
+    {
+      "id": "vortex",
+      "name": "House Vortex",
+      "badge": "/assets/badges/vortex.png",
+      "description": "High-energy chaos, nightlife, zero structure.",
+      "tagline": "Live fast, sleep never.",
+      "gradient": {
+        "from": "#3a1a2a",
+        "to": "#200a15",
+        "accent": "#9a4a6a"
+      },
+      "weights": {
+        "ambition": 1,
+        "creativity": 2,
+        "chaos": 5,
+        "discipline": 0,
+        "social": 5,
+        "individualism": 1,
+        "eccentricity": 2
+      }
+    },
+    {
+      "id": "crescendo",
+      "name": "House Crescendo",
+      "badge": "/assets/badges/crescendo.png",
+      "description": "Music, arts, performance. Lives for expression.",
+      "tagline": "Create without limits.",
+      "gradient": {
+        "from": "#2a2a1a",
+        "to": "#15150a",
+        "accent": "#9a8a4a"
+      },
+      "weights": {
+        "ambition": 2,
+        "creativity": 5,
+        "chaos": 2,
+        "discipline": 1,
+        "social": 3,
+        "individualism": 2,
+        "eccentricity": 3
+      }
+    },
+    {
+      "id": "meridian",
+      "name": "House Meridian",
+      "badge": "/assets/badges/meridian.png",
+      "description": "Academic grinders and GPA maximalists.",
+      "tagline": "Excellence through discipline.",
+      "gradient": {
+        "from": "#1a1a2a",
+        "to": "#0a0a15",
+        "accent": "#6a6a9a"
+      },
+      "weights": {
+        "ambition": 4,
+        "creativity": 1,
+        "chaos": 0,
+        "discipline": 5,
+        "social": 1,
+        "individualism": 2,
+        "eccentricity": 0
+      }
+    },
+    {
+      "id": "solus",
+      "name": "House Solus",
+      "badge": "/assets/badges/solus.png",
+      "description": "Independent, introverted, lone-wolf types.",
+      "tagline": "Strength in solitude.",
+      "gradient": {
+        "from": "#1a2a2a",
+        "to": "#0a1515",
+        "accent": "#4a8a7a"
+      },
+      "weights": {
+        "ambition": 2,
+        "creativity": 2,
+        "chaos": 1,
+        "discipline": 2,
+        "social": 0,
+        "individualism": 5,
+        "eccentricity": 2
+      }
+    },
+    {
+      "id": "rift",
+      "name": "House Rift",
+      "badge": "/assets/badges/rift.png",
+      "description": "Rebels, contrarians, don't-care-about-rules crowd.",
+      "tagline": "Rules are suggestions.",
+      "gradient": {
+        "from": "#2a1a1a",
+        "to": "#150a0a",
+        "accent": "#9a5a4a"
+      },
+      "weights": {
+        "ambition": 2,
+        "creativity": 3,
+        "chaos": 3,
+        "discipline": 0,
+        "social": 2,
+        "individualism": 4,
+        "eccentricity": 3
+      }
+    },
+    {
+      "id": "flux",
+      "name": "House Flux",
+      "badge": "/assets/badges/flux.png",
+      "description": "Weirdos, chaotic creatives, unpredictable energy.",
+      "tagline": "Embrace the chaos.",
+      "gradient": {
+        "from": "#2a1a2a",
+        "to": "#150a15",
+        "accent": "#8a4a9a"
+      },
+      "weights": {
+        "ambition": 1,
+        "creativity": 4,
+        "chaos": 4,
+        "discipline": 0,
+        "social": 2,
+        "individualism": 3,
+        "eccentricity": 5
+      }
+    }
+  ]
+}

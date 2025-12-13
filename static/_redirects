@@ -1,2 +1,0 @@
-# Redirect Netlify subdomain to custom domain
-https://sortingscroll.netlify.app/* https://sortingscroll.nopejs.me/:splat 301!

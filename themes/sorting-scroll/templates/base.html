@@ -3,30 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="{% block description %}{{ config.description | default(value='Discover which house you belong to') }}{% endblock %}">
-    <meta name="google-site-verification" content="lZf1W26FUO3GfIdvhOBdFeK3O8HTd5fkSQ1eBdWc1lA" />
+    <meta name="description" content="{% block description %}{{ config.extra.site_description | default(value='Discover which house you belong to') }}{% endblock %}">
+    {% if config.extra.google_site_verification %}
+    <meta name="google-site-verification" content="{{ config.extra.google_site_verification }}" />
+    {% endif %}
     
-    <title>{% block title %}{{ config.title | default(value='Sorting Scroll') }}{% endblock %}</title>
+    <title>{% block title %}{{ config.extra.site_title | default(value='Sorting Scroll') }}{% endblock %}</title>
     
     <!-- Open Graph / Social Sharing -->
+    {% set og_title = config.extra.site_title | default(value='Sorting Scroll') %}
+    {% set og_description = config.extra.hero_subtitle | default(value='Answer ten questions. Discover which of the seven houses aligns with your personality.') %}
     {% block og %}
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{ current_url | default(value=config.base_url) }}">
-    <meta property="og:title" content="{% block og_title %}Sorting Scroll{% endblock %}">
-    <meta property="og:description" content="{% block og_description %}Answer ten questions. Discover which of the seven houses aligns with your personality.{% endblock %}">
+    <meta property="og:title" content="{{ og_title }}">
+    <meta property="og:description" content="{{ og_description }}">
+    {% if config.extra.og_image %}
+    <meta property="og:image" content="{{ config.extra.og_image }}">
+    {% else %}
     <meta property="og:image" content="https://api.microlink.io/?url={{ current_url | default(value=config.base_url) | urlencode }}&screenshot=true&meta=false&embed=screenshot.url">
+    {% endif %}
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{% block twitter_title %}Sorting Scroll{% endblock %}">
-    <meta name="twitter:description" content="{% block twitter_description %}Answer ten questions. Discover which of the seven houses aligns with your personality.{% endblock %}">
+    <meta name="twitter:title" content="{{ og_title }}">
+    <meta name="twitter:description" content="{{ og_description }}">
+    {% if config.extra.og_image %}
+    <meta name="twitter:image" content="{{ config.extra.og_image }}">
+    {% else %}
     <meta name="twitter:image" content="https://api.microlink.io/?url={{ current_url | default(value=config.base_url) | urlencode }}&screenshot=true&meta=false&embed=screenshot.url">
+    {% endif %}
     {% endblock %}
     
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/assets/images/hat.png">
+    <link rel="icon" type="image/png" href="{{ config.extra.site_logo | default(value='/assets/images/hat.png') }}">
     
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,8 +48,10 @@
     <!-- Icons (Lucide) -->
     <script src="https://unpkg.com/lucide@latest"></script>
 
-    <!-- Site Analytics -->
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="dab6c4af-afc5-470b-b35a-53848cf99295"></script>
+    <!-- Site Analytics (optional) -->
+    {% if config.extra.analytics_id %}
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="{{ config.extra.analytics_id }}"></script>
+    {% endif %}
     
     <!-- Styles -->
     <link rel="stylesheet" href="{{ get_url(path='sorting-scroll.css') }}">
