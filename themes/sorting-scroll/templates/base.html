@@ -8,6 +8,23 @@
     
     <title>{% block title %}{{ config.title | default(value='Sorting Scroll') }}{% endblock %}</title>
     
+    <!-- Open Graph / Social Sharing -->
+    {% block og %}
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ current_url | default(value=config.base_url) }}">
+    <meta property="og:title" content="{% block og_title %}Sorting Scroll{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}Answer ten questions. Discover which of the seven houses aligns with your personality.{% endblock %}">
+    <meta property="og:image" content="https://api.microlink.io/?url={{ current_url | default(value=config.base_url) | urlencode }}&screenshot=true&meta=false&embed=screenshot.url">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{% block twitter_title %}Sorting Scroll{% endblock %}">
+    <meta name="twitter:description" content="{% block twitter_description %}Answer ten questions. Discover which of the seven houses aligns with your personality.{% endblock %}">
+    <meta name="twitter:image" content="https://api.microlink.io/?url={{ current_url | default(value=config.base_url) | urlencode }}&screenshot=true&meta=false&embed=screenshot.url">
+    {% endblock %}
+    
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="/assets/images/hat.png">
     
