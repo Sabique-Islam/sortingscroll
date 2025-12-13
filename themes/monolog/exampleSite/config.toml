@@ -27,14 +27,13 @@ site_title = "monolog"
 site_description = "A terminal-aesthetic blog"
 site_tagline = "thoughts in monospace"
 
+# Navigation links
+nav_links = [
+    { name = "about", url = "/about" },
+]
+
 # Optional: Logo image
 # site_logo = "/images/logo.png"
-
-# Optional: Navigation links
-# nav_links = [
-#     { name = "blog", url = "/blog" },
-#     { name = "about", url = "/about" },
-# ]
 
 # Optional: Analytics (leave empty to disable)
 # analytics_id = ""

@@ -14,12 +14,9 @@
         <loc>http://127.0.0.1:1111/tags/</loc>
     </url>
     <url>
-        <loc>http://127.0.0.1:1111/tags/terminal/</loc>
+        <loc>http://127.0.0.1:1111/tags/guide/</loc>
     </url>
     <url>
-        <loc>http://127.0.0.1:1111/tags/theme/</loc>
-    </url>
-    <url>
-        <loc>http://127.0.0.1:1111/tags/zola/</loc>
+        <loc>http://127.0.0.1:1111/tags/setup/</loc>
     </url>
 </urlset>

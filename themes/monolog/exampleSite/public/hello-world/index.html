@@ -6,7 +6,7 @@
     <meta name="description" content="A terminal-aesthetic blog">
     
     
-    <title>Hello World | monolog</title>
+    <title>Getting Started | monolog</title>
     
     <!-- Open Graph / Social Sharing -->
     
@@ -75,30 +75,50 @@
 <div class="container">
     <article class="page">
         <header class="page-header">
-            <h1 class="page-title">Hello World</h1>
+            <h1 class="page-title">Getting Started</h1>
             
             <time class="page-date">2025-01-01</time>
             
             
-            <p class="page-desc">Welcome to monolog, a terminal-aesthetic theme for Zola.</p>
+            <p class="page-desc">How to install and use the monolog theme</p>
             
         </header>
         
         <div class="page-content">
-            <p>This is a sample blog post. Monolog is designed for developers and writers who appreciate the aesthetic of terminal interfaces.</p>
-<h2 id="features">Features</h2>
-<ul>
-<li>Dark theme with monospace typography</li>
-<li>Minimal, distraction-free design</li>
-<li>Built for Zola static site generator</li>
-</ul>
-<h2 id="code-example">Code Example</h2>
-<pre data-lang="rust" style="background-color:#2b303b;color:#c0c5ce;" class="language-rust "><code class="language-rust" data-lang="rust"><span style="color:#b48ead;">fn </span><span style="color:#8fa1b3;">main</span><span>() {
-</span><span>    println!(&quot;</span><span style="color:#a3be8c;">Hello, monolog!</span><span>&quot;);
-</span><span>}
+            <h2 id="install">Install</h2>
+<p>Add monolog to your Zola site:</p>
+<pre data-lang="bash" style="background-color:#2b303b;color:#c0c5ce;" class="language-bash "><code class="language-bash" data-lang="bash"><span style="color:#96b5b4;">cd</span><span> your-site
+</span><span style="color:#bf616a;">git</span><span> submodule add https://github.com/nopejs/monolog themes/monolog
 </span></code></pre>
-<h2 id="what-s-next">What's Next</h2>
-<p>Start writing your own posts in the <code>content/</code> directory.</p>
+<p>Enable in <code>config.toml</code>:</p>
+<pre data-lang="toml" style="background-color:#2b303b;color:#c0c5ce;" class="language-toml "><code class="language-toml" data-lang="toml"><span style="color:#bf616a;">theme </span><span>= &quot;</span><span style="color:#a3be8c;">monolog</span><span>&quot;
+</span><span style="color:#bf616a;">compile_sass </span><span>= </span><span style="color:#d08770;">true
+</span></code></pre>
+<h2 id="configure">Configure</h2>
+<pre data-lang="toml" style="background-color:#2b303b;color:#c0c5ce;" class="language-toml "><code class="language-toml" data-lang="toml"><span>[extra]
+</span><span style="color:#bf616a;">site_title </span><span>= &quot;</span><span style="color:#a3be8c;">your site</span><span>&quot;
+</span><span style="color:#bf616a;">site_description </span><span>= &quot;</span><span style="color:#a3be8c;">your description</span><span>&quot;
+</span><span style="color:#bf616a;">site_tagline </span><span>= &quot;</span><span style="color:#a3be8c;">your tagline</span><span>&quot;
+</span></code></pre>
+<h2 id="write">Write</h2>
+<p>Create <code>content/_index.md</code>:</p>
+<pre data-lang="markdown" style="background-color:#2b303b;color:#c0c5ce;" class="language-markdown "><code class="language-markdown" data-lang="markdown"><span>+++
+</span><span>title = &quot;Home&quot;
+</span><span>template = &quot;index.html&quot;
+</span><span>+++
+</span></code></pre>
+<p>Create <code>content/first-post.md</code>:</p>
+<pre data-lang="markdown" style="background-color:#2b303b;color:#c0c5ce;" class="language-markdown "><code class="language-markdown" data-lang="markdown"><span>+++
+</span><span>title = &quot;First Post&quot;
+</span><span>date = 2025-01-01
+</span><span>+++
+</span><span>
+</span><span>Content here.
+</span></code></pre>
+<h2 id="build">Build</h2>
+<pre data-lang="bash" style="background-color:#2b303b;color:#c0c5ce;" class="language-bash "><code class="language-bash" data-lang="bash"><span style="color:#bf616a;">zola</span><span> serve
+</span></code></pre>
+<p>Visit http://127.0.0.1:1111</p>
 
         </div>
 
@@ -106,11 +126,9 @@
         <footer class="page-footer">
             <div class="tags">
                 
-                <a href="http://127.0.0.1:1111/tags/zola/" class="tag">#zola</a>
+                <a href="http://127.0.0.1:1111/tags/guide/" class="tag">#guide</a>
                 
-                <a href="http://127.0.0.1:1111/tags/theme/" class="tag">#theme</a>
-                
-                <a href="http://127.0.0.1:1111/tags/terminal/" class="tag">#terminal</a>
+                <a href="http://127.0.0.1:1111/tags/setup/" class="tag">#setup</a>
                 
             </div>
         </footer>
